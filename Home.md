@@ -13,9 +13,9 @@ Places to add and confirm with hours and availability
  - Bombay Spice
  - Peppa's Jerk Chicken
  - Lula Bird
- - Black Nile
- - Mayfield
- - Guero's
+ - ~Black Nile~ - 4/5 open
+ - ~Mayfield~ - 4/5 closed
+ - ~Guero's~ - 4/5 closed
  - Diwan
  - Lula Bagel
  - Bagel Pub
