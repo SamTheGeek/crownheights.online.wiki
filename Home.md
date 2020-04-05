@@ -6,9 +6,9 @@ Places to add and confirm with hours and availability
  - Breukelen 
  - ~Chavela's~ - 4/4 closed
  - ~Catfish~ - 4/4 closed
- - Cafe Rue Dix
+ - ~Cafe Rue Dix~ - 4/4 open
  - Gloria's
- - King Tai
+ - ~King Tai~ - 4/4 open
  - Uotora
  - Bombay Spice
  - Peppa's Jerk Chicken
