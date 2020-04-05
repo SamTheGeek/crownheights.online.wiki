@@ -1,11 +1,11 @@
 Places to add and confirm with hours and availability
 
- - Barbacino
+ - ~Barbacino~ - 4/4 open
  - Bunsmith
  - Chocolatte
  - Breukelen 
- - Chavela's
- - Catfish
+ - ~Chavela's~ - 4/4 closed
+ - ~Catfish~ - 4/4 closed
  - Cafe Rue Dix
  - Gloria's
  - King Tai
@@ -19,7 +19,7 @@ Places to add and confirm with hours and availability
  - Diwan
  - Lula Bagel
  - Bagel Pub
- - Bien Cuit
+ - ~Bien Cuit~ -4/4 open
  - Silver Rice
  - Banhmigos
  - J's Wong
