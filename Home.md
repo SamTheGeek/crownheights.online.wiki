@@ -9,7 +9,7 @@ Places to add and confirm with hours and availability
  - ~Cafe Rue Dix~ - 4/4 open
  - Gloria's
  - ~King Tai~ - 4/4 open
- - Uotora
+ - ~Uotora~ - 4/5 open
  - Bombay Spice
  - Peppa's Jerk Chicken
  - Lula Bird
