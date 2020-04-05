@@ -24,7 +24,7 @@ Places to add and confirm with hours and availability
  - Banhmigos
  - J's Wong
  - Glady's
- - Hunky Dory
+ - ~Hunky Dory~ - Sorta open, 4/5
  - Little Zelda
  - Tamra Teahouse
  - 
